@@ -137,7 +137,7 @@ footer{background:#072f5b;color:white;padding:46px 0}
 dialog{border:none;padding:0;color:inherit}
 dialog::backdrop{background:#00152dc4;backdrop-filter:blur(5px)}
 #viewer{position:fixed;inset:0;width:100%;max-width:none;max-height:none;height:100%;margin:0;background:#060f19f7;color:white}
-#viewer[open]{display:grid;grid-template-rows:auto 1fr auto auto;gap:12px;padding:12px 3% 22px}
+#viewer[open]{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto auto;gap:12px;padding:12px 3% 22px}
 .viewer-tools,.film,.photo-info,.query{display:flex;align-items:center}
 .viewer-tools{gap:8px}
 #v-title{margin-right:auto;letter-spacing:.1em}
@@ -152,7 +152,7 @@ dialog::backdrop{background:#00152dc4;backdrop-filter:blur(5px)}
 .zoomed #large-photo{position:static;width:auto;height:auto;min-width:140%;max-width:300%;cursor:zoom-out}
 .photo-info{justify-content:center;gap:20px;min-height:34px}
 .photo-info span{color:#b4c1cd;font:15px Georgia,serif}
-.film{position:relative;width:max-content;max-width:100%;margin:auto;overflow:auto;gap:6px;scrollbar-width:thin;scrollbar-color:#888 transparent;padding:4px}
+.film{position:relative;min-width:0;width:max-content;max-width:100%;margin:auto;overflow:auto;gap:6px;scrollbar-width:thin;scrollbar-color:#888 transparent;padding:4px}
 .film button{padding:2px;opacity:.55;border:1px solid transparent;flex-shrink:0}
 .film [aria-current=true],.film button:hover{opacity:1;border-color:white}
 .film img{width:72px;height:48px}
