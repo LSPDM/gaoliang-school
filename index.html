@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>师宗县高良民族中学</title>
+  <meta name="description" content="走进云南省曲靖市师宗县高良民族中学，翻阅榕园的校园影像、民族文化和师生书画作品。">
+  <meta name="theme-color" content="#093e74">
+  <meta name="robots" content="noindex, noarchive, noimageindex">
+  <link rel="icon" href="assets/crest.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="collection.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至正文</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#home" aria-label="师宗县高良民族中学首页">
+        <img src="assets/crest.png" width="64" height="64" alt="校徽">
+        <span>师宗县高良民族中学<small>SHIZONG GAOLIANG ETHNIC MIDDLE SCHOOL</small></span>
+      </a>
+      <nav id="nav" aria-label="网站导航">
+        <a href="#home">首页</a>
+        <a href="#about">学校概况</a>
+        <a href="#gallery">校园影像</a>
+        <a href="#culture">民族文化</a>
+        <a href="#art">师生画展</a>
+      </nav>
+      <div class="utilities">
+        <button class="icon-btn" id="search" aria-label="搜索照片与相册" aria-haspopup="dialog"></button>
+        <button class="icon-btn" id="menu" aria-label="导航菜单" aria-controls="nav" aria-expanded="false"></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <noscript>请在浏览器中启用 JavaScript，以浏览师宗县高良民族中学的相册。</noscript>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footname"><img src="assets/crest.png" width="56" height="56" alt=""><div>师宗县高良民族中学<small>云南省曲靖市师宗县高良壮族苗族瑶族乡</small></div></div>
+      <div class="footlinks"><a href="#about">学校概况</a><a href="#gallery">校园影像</a><a href="#culture">民族文化</a><a href="#art">师生画展</a></div>
+      <button id="back-top" class="circle" aria-label="回到页首"></button>
+    </div>
+  </footer>
+  <dialog id="finder" aria-label="搜索校园影像">
+    <div class="query"><span></span><input type="search" id="query" autocomplete="off" placeholder="搜索相册、照片或画作" aria-label="搜索相册、照片或画作"><button class="icon-btn" data-close aria-label="关闭搜索"></button></div>
+    <div class="results"></div>
+  </dialog>
+  <dialog id="viewer" aria-label="图片浏览">
+    <div class="viewer-tools"><span id="v-title"></span><button id="zoom" class="icon-btn" aria-label="放大图片"></button><button id="show" class="icon-btn" aria-label="自动播放"></button><button class="icon-btn" data-close aria-label="关闭图片"></button></div>
+    <div class="stage">
+      <div class="view-scroll"><img id="large-photo" src="assets/crest.png" alt=""></div>
+      <button id="prev" class="circle" aria-label="上一张"></button><button id="next" class="circle" aria-label="下一张"></button>
+    </div>
+    <div class="photo-info" aria-live="polite"></div>
+    <div class="film"></div>
+  </dialog>
+</body>
+</html>
